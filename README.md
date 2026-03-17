@@ -6,7 +6,7 @@ This project is designed for intelligent customer support in the robot cleaning 
 
 ## Demo Scenario
 
-This system is built around a Chinese smart customer service use case called **“智扫通机器人智能客服”**.  
+This system is built around a smart customer service use case.
 The current app provides a chat interface where users can:
 
 - ask product usage and troubleshooting questions
@@ -14,7 +14,7 @@ The current app provides a chat interface where users can:
 - get environment-aware suggestions
 - generate monthly user usage reports
 
-The Streamlit entry file initializes a chat interface and streams agent responses in real time. The app title in the current implementation is **“智扫通机器人智能客服”**. :contentReference[oaicite:1]{index=1}
+The Streamlit entry file initializes a chat interface and streams agent responses in real time. 
 
 ---
 
